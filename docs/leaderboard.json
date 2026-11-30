@@ -353,6 +353,19 @@
       "week": 12
     },
     {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "NE @ LAC",
+      "nfl_team": "LAC",
+      "player": "Oronde Gadsden",
+      "player_id": "12493",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 12
+    },
+    {
       "fantasy_team": "Jcarp12",
       "manager": "Jcarp12",
       "nfl_game": "PHI @ DAL",
@@ -367,6 +380,16 @@
     }
   ],
   "leaderboard": [
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "negative": 0,
+      "roster_id": "11",
+      "total": 5,
+      "weeks_with_bust": 5,
+      "worst": 0.0,
+      "zero": 5
+    },
     {
       "fantasy_team": "NFL IR Squad",
       "manager": "Jeb5",
@@ -406,16 +429,6 @@
       "weeks_with_bust": 4,
       "worst": -0.76,
       "zero": 3
-    },
-    {
-      "fantasy_team": "John Cena’s Make-A-Wish",
-      "manager": "AuntHelga",
-      "negative": 0,
-      "roster_id": "11",
-      "total": 4,
-      "weeks_with_bust": 4,
-      "worst": 0.0,
-      "zero": 4
     },
     {
       "fantasy_team": "Lisan al Caleb",
@@ -491,5 +504,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-11-27T02:14:44+00:00"
+  "updated_at": "2026-11-30T00:44:29+00:00"
 }
