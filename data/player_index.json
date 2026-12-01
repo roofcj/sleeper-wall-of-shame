@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-11-30",
+  "fetched_on": "2026-12-01",
   "players": {
     "10213": {
       "full_name": "Tre Tucker",
@@ -49,7 +49,7 @@
     "11439": {
       "full_name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": null
+      "team": "LAC"
     },
     "11557": {
       "full_name": "Joe Milton",
@@ -719,7 +719,7 @@
     "5870": {
       "full_name": "Daniel Jones",
       "position": "QB",
-      "team": null
+      "team": "ATL"
     },
     "5872": {
       "full_name": "Deebo Samuel Sr.",
@@ -934,7 +934,7 @@
     "8129": {
       "full_name": "Dameon Pierce",
       "position": "RB",
-      "team": null
+      "team": "CHI"
     },
     "8130": {
       "full_name": "Trey McBride",
