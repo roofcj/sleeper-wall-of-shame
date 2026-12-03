@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-02",
+  "fetched_on": "2026-12-03",
   "players": {
     "10213": {
       "full_name": "Tre Tucker",
@@ -236,6 +236,11 @@
       "position": "RB",
       "team": "NE"
     },
+    "12492": {
+      "full_name": "Pat Bryant",
+      "position": "WR",
+      "team": "DEN"
+    },
     "12493": {
       "full_name": "Oronde Gadsden",
       "position": "TE",
@@ -391,6 +396,11 @@
       "position": "WR",
       "team": "NO"
     },
+    "13285": {
+      "full_name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG"
+    },
     "13286": {
       "full_name": "Jadarian Price",
       "position": "RB",
@@ -435,6 +445,11 @@
       "full_name": "Ted Hurst III",
       "position": "WR",
       "team": "TB"
+    },
+    "13322": {
+      "full_name": "Sam Roush",
+      "position": "TE",
+      "team": "CHI"
     },
     "13330": {
       "full_name": "Kenyon Sadiq",
@@ -955,6 +970,11 @@
       "full_name": "Khalil Shakir",
       "position": "WR",
       "team": "BUF"
+    },
+    "8135": {
+      "full_name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS"
     },
     "8136": {
       "full_name": "Rachaad White",
