@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-03",
+  "fetched_on": "2026-12-04",
   "players": {
     "10213": {
       "full_name": "Tre Tucker",
@@ -814,7 +814,7 @@
     "6806": {
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN"
+      "team": null
     },
     "6813": {
       "full_name": "Jonathan Taylor",
