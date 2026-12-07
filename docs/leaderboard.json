@@ -377,6 +377,45 @@
       "roster_id": "5",
       "type": "Zero",
       "week": 12
+    },
+    {
+      "fantasy_team": "Burrow my Dak in her ass",
+      "manager": "Corboner",
+      "nfl_game": "JAX @ CHI",
+      "nfl_team": "CHI",
+      "player": "Sam Roush",
+      "player_id": "13322",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "1",
+      "type": "Zero",
+      "week": 13
+    },
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "LAC @ TB",
+      "nfl_team": "LAC",
+      "player": "Oronde Gadsden",
+      "player_id": "12493",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 13
+    },
+    {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "nfl_game": "DET @ ATL",
+      "nfl_team": "ATL",
+      "player": "Michael Penix Jr.",
+      "player_id": "11559",
+      "points": 0.0,
+      "position": "QB",
+      "roster_id": "6",
+      "type": "Zero",
+      "week": 13
     }
   ],
   "leaderboard": [
@@ -385,10 +424,20 @@
       "manager": "AuntHelga",
       "negative": 0,
       "roster_id": "11",
+      "total": 6,
+      "weeks_with_bust": 6,
+      "worst": 0.0,
+      "zero": 6
+    },
+    {
+      "fantasy_team": "Burrow my Dak in her ass",
+      "manager": "Corboner",
+      "negative": 1,
+      "roster_id": "1",
       "total": 5,
       "weeks_with_bust": 5,
-      "worst": 0.0,
-      "zero": 5
+      "worst": -1.0,
+      "zero": 4
     },
     {
       "fantasy_team": "NFL IR Squad",
@@ -399,16 +448,6 @@
       "weeks_with_bust": 3,
       "worst": 0.0,
       "zero": 5
-    },
-    {
-      "fantasy_team": "Burrow my Dak in her ass",
-      "manager": "Corboner",
-      "negative": 1,
-      "roster_id": "1",
-      "total": 4,
-      "weeks_with_bust": 4,
-      "worst": -1.0,
-      "zero": 3
     },
     {
       "fantasy_team": "Jcarp12",
@@ -441,6 +480,16 @@
       "zero": 1
     },
     {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "negative": 0,
+      "roster_id": "6",
+      "total": 2,
+      "weeks_with_bust": 2,
+      "worst": 0.0,
+      "zero": 2
+    },
+    {
       "fantasy_team": "Love Deez Njigbas",
       "manager": "coledochod",
       "negative": 0,
@@ -449,16 +498,6 @@
       "weeks_with_bust": 2,
       "worst": 0.0,
       "zero": 2
-    },
-    {
-      "fantasy_team": "Despicable Maye",
-      "manager": "benjtu",
-      "negative": 0,
-      "roster_id": "6",
-      "total": 1,
-      "weeks_with_bust": 1,
-      "worst": 0.0,
-      "zero": 1
     },
     {
       "fantasy_team": "McCalf Hurts",
@@ -504,5 +543,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-01T05:41:01+00:00"
+  "updated_at": "2026-12-07T01:23:09+00:00"
 }

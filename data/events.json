@@ -376,6 +376,45 @@
       "roster_id": "5",
       "type": "Zero",
       "week": 12
+    },
+    {
+      "fantasy_team": "Burrow my Dak in her ass",
+      "manager": "Corboner",
+      "nfl_game": "JAX @ CHI",
+      "nfl_team": "CHI",
+      "player": "Sam Roush",
+      "player_id": "13322",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "1",
+      "type": "Zero",
+      "week": 13
+    },
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "LAC @ TB",
+      "nfl_team": "LAC",
+      "player": "Oronde Gadsden",
+      "player_id": "12493",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 13
+    },
+    {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "nfl_game": "DET @ ATL",
+      "nfl_team": "ATL",
+      "player": "Michael Penix Jr.",
+      "player_id": "11559",
+      "points": 0.0,
+      "position": "QB",
+      "roster_id": "6",
+      "type": "Zero",
+      "week": 13
     }
   ],
   "identity": "1391788553402347520:2026"
