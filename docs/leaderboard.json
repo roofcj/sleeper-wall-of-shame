@@ -379,6 +379,19 @@
       "week": 12
     },
     {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "HOU @ PIT",
+      "nfl_team": "PIT",
+      "player": "Rico Dowdle",
+      "player_id": "7021",
+      "points": -0.2,
+      "position": "RB",
+      "roster_id": "11",
+      "type": "Negative",
+      "week": 13
+    },
+    {
       "fantasy_team": "Burrow my Dak in her ass",
       "manager": "Corboner",
       "nfl_game": "JAX @ CHI",
@@ -422,11 +435,11 @@
     {
       "fantasy_team": "John Cena’s Make-A-Wish",
       "manager": "AuntHelga",
-      "negative": 0,
+      "negative": 1,
       "roster_id": "11",
-      "total": 6,
+      "total": 7,
       "weeks_with_bust": 6,
-      "worst": 0.0,
+      "worst": -0.2,
       "zero": 6
     },
     {
@@ -543,5 +556,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-07T01:23:09+00:00"
+  "updated_at": "2026-12-07T10:08:37+00:00"
 }

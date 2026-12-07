@@ -378,6 +378,19 @@
       "week": 12
     },
     {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "HOU @ PIT",
+      "nfl_team": "PIT",
+      "player": "Rico Dowdle",
+      "player_id": "7021",
+      "points": -0.2,
+      "position": "RB",
+      "roster_id": "11",
+      "type": "Negative",
+      "week": 13
+    },
+    {
       "fantasy_team": "Burrow my Dak in her ass",
       "manager": "Corboner",
       "nfl_game": "JAX @ CHI",
