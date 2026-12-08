@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-07",
+  "fetched_on": "2026-12-08",
   "players": {
     "10213": {
       "full_name": "Tre Tucker",
@@ -65,6 +65,11 @@
       "full_name": "Caleb Williams",
       "position": "QB",
       "team": "CHI"
+    },
+    "11562": {
+      "full_name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO"
     },
     "11563": {
       "full_name": "Bo Nix",
@@ -666,6 +671,11 @@
       "position": "QB",
       "team": "SEA"
     },
+    "4972": {
+      "full_name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT"
+    },
     "4983": {
       "full_name": "DJ Moore",
       "position": "WR",
@@ -814,7 +824,7 @@
     "6806": {
       "full_name": "J.K. Dobbins",
       "position": "RB",
-      "team": null
+      "team": "JAX"
     },
     "6813": {
       "full_name": "Jonathan Taylor",
