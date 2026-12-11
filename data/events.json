@@ -428,6 +428,19 @@
       "roster_id": "6",
       "type": "Zero",
       "week": 13
+    },
+    {
+      "fantasy_team": "Burrow my Dak in her ass",
+      "manager": "Corboner",
+      "nfl_game": "MIN @ NE",
+      "nfl_team": "NE",
+      "player": "Eli Raridon",
+      "player_id": "13421",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "1",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "identity": "1391788553402347520:2026"

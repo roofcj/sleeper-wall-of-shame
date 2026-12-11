@@ -429,6 +429,19 @@
       "roster_id": "6",
       "type": "Zero",
       "week": 13
+    },
+    {
+      "fantasy_team": "Burrow my Dak in her ass",
+      "manager": "Corboner",
+      "nfl_game": "MIN @ NE",
+      "nfl_team": "NE",
+      "player": "Eli Raridon",
+      "player_id": "13421",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "1",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "leaderboard": [
@@ -447,10 +460,10 @@
       "manager": "Corboner",
       "negative": 1,
       "roster_id": "1",
-      "total": 5,
-      "weeks_with_bust": 5,
+      "total": 6,
+      "weeks_with_bust": 6,
       "worst": -1.0,
-      "zero": 4
+      "zero": 5
     },
     {
       "fantasy_team": "NFL IR Squad",
@@ -556,5 +569,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-08T09:30:36+00:00"
+  "updated_at": "2026-12-11T19:09:59+00:00"
 }
