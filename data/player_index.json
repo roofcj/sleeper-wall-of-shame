@@ -196,6 +196,11 @@
       "position": "QB",
       "team": "MIN"
     },
+    "11729": {
+      "full_name": "Sione Vaki",
+      "position": "RB",
+      "team": "DET"
+    },
     "11783": {
       "full_name": "Ryan Flournoy",
       "position": "WR",
@@ -1060,6 +1065,11 @@
       "full_name": "Brock Purdy",
       "position": "QB",
       "team": "SF"
+    },
+    "8205": {
+      "full_name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET"
     },
     "8210": {
       "full_name": "Chig Okonkwo",
