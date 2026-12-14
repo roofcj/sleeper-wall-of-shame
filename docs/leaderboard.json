@@ -442,6 +442,32 @@
       "roster_id": "1",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "nfl_game": "HOU @ WSH",
+      "nfl_team": "WAS",
+      "player": "Treylon Burks",
+      "player_id": "8135",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "5",
+      "type": "Zero",
+      "week": 14
+    },
+    {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "nfl_game": "IND @ PHI",
+      "nfl_team": "PHI",
+      "player": "DeVonta Smith",
+      "player_id": "7525",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "6",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "leaderboard": [
@@ -466,6 +492,16 @@
       "zero": 5
     },
     {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "negative": 1,
+      "roster_id": "5",
+      "total": 5,
+      "weeks_with_bust": 5,
+      "worst": -0.7,
+      "zero": 4
+    },
+    {
       "fantasy_team": "NFL IR Squad",
       "manager": "Jeb5",
       "negative": 0,
@@ -474,16 +510,6 @@
       "weeks_with_bust": 3,
       "worst": 0.0,
       "zero": 5
-    },
-    {
-      "fantasy_team": "Jcarp12",
-      "manager": "Jcarp12",
-      "negative": 1,
-      "roster_id": "5",
-      "total": 4,
-      "weeks_with_bust": 4,
-      "worst": -0.7,
-      "zero": 3
     },
     {
       "fantasy_team": "St Browns Apostles",
@@ -496,6 +522,16 @@
       "zero": 3
     },
     {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "negative": 0,
+      "roster_id": "6",
+      "total": 3,
+      "weeks_with_bust": 3,
+      "worst": 0.0,
+      "zero": 3
+    },
+    {
       "fantasy_team": "Lisan al Caleb",
       "manager": "Wawee",
       "negative": 1,
@@ -504,16 +540,6 @@
       "weeks_with_bust": 2,
       "worst": -0.1,
       "zero": 1
-    },
-    {
-      "fantasy_team": "Despicable Maye",
-      "manager": "benjtu",
-      "negative": 0,
-      "roster_id": "6",
-      "total": 2,
-      "weeks_with_bust": 2,
-      "worst": 0.0,
-      "zero": 2
     },
     {
       "fantasy_team": "Love Deez Njigbas",
@@ -569,5 +595,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-11T19:09:59+00:00"
+  "updated_at": "2026-12-14T06:36:55+00:00"
 }

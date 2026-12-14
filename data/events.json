@@ -441,6 +441,32 @@
       "roster_id": "1",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "nfl_game": "HOU @ WSH",
+      "nfl_team": "WAS",
+      "player": "Treylon Burks",
+      "player_id": "8135",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "5",
+      "type": "Zero",
+      "week": 14
+    },
+    {
+      "fantasy_team": "Despicable Maye",
+      "manager": "benjtu",
+      "nfl_game": "IND @ PHI",
+      "nfl_team": "PHI",
+      "player": "DeVonta Smith",
+      "player_id": "7525",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "6",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "identity": "1391788553402347520:2026"
