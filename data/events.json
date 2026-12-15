@@ -467,6 +467,19 @@
       "roster_id": "6",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "Taylor Park Boys",
+      "manager": "tsare",
+      "nfl_game": "PIT @ JAX",
+      "nfl_team": "JAC",
+      "player": "Brenton Strange",
+      "player_id": "9480",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "8",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "identity": "1391788553402347520:2026"

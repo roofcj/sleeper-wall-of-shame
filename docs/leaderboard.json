@@ -1,5 +1,5 @@
 {
-  "current_week": 14,
+  "current_week": 15,
   "events": [
     {
       "fantasy_team": "Burrow my Dak in her ass",
@@ -468,6 +468,19 @@
       "roster_id": "6",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "Taylor Park Boys",
+      "manager": "tsare",
+      "nfl_game": "PIT @ JAX",
+      "nfl_team": "JAC",
+      "player": "Brenton Strange",
+      "player_id": "9480",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "8",
+      "type": "Zero",
+      "week": 14
     }
   ],
   "leaderboard": [
@@ -572,20 +585,20 @@
       "zero": 1
     },
     {
-      "fantasy_team": "Pukake Party",
-      "manager": "showstoppa96",
-      "negative": 0,
-      "roster_id": "9",
-      "total": 0,
-      "weeks_with_bust": 0,
-      "worst": null,
-      "zero": 0
-    },
-    {
       "fantasy_team": "Taylor Park Boys",
       "manager": "tsare",
       "negative": 0,
       "roster_id": "8",
+      "total": 1,
+      "weeks_with_bust": 1,
+      "worst": 0.0,
+      "zero": 1
+    },
+    {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "negative": 0,
+      "roster_id": "9",
       "total": 0,
       "weeks_with_bust": 0,
       "worst": null,
@@ -595,5 +608,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-14T06:36:55+00:00"
+  "updated_at": "2026-12-15T23:34:54+00:00"
 }
