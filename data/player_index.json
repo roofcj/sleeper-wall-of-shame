@@ -216,6 +216,11 @@
       "position": "RB",
       "team": "CLE"
     },
+    "12472": {
+      "full_name": "Raheim Sanders",
+      "position": "RB",
+      "team": "CLE"
+    },
     "12474": {
       "full_name": "Woody Marks",
       "position": "RB",
@@ -1170,6 +1175,11 @@
       "full_name": "DeMario Douglas",
       "position": "WR",
       "team": "NE"
+    },
+    "9502": {
+      "full_name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU"
     },
     "9506": {
       "full_name": "Sean Tucker",
