@@ -481,6 +481,45 @@
       "roster_id": "8",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "ATL @ WSH",
+      "nfl_team": "ATL",
+      "player": "Drake London",
+      "player_id": "8112",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 15
+    },
+    {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "nfl_game": "NO @ TB",
+      "nfl_team": "NO",
+      "player": "Devaughn Vele",
+      "player_id": "11834",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "5",
+      "type": "Zero",
+      "week": 15
+    },
+    {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "nfl_game": "JAX @ HOU",
+      "nfl_team": "JAC",
+      "player": "Jakobi Meyers",
+      "player_id": "5947",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "9",
+      "type": "Zero",
+      "week": 15
     }
   ],
   "leaderboard": [
@@ -489,10 +528,10 @@
       "manager": "AuntHelga",
       "negative": 1,
       "roster_id": "11",
-      "total": 7,
-      "weeks_with_bust": 6,
+      "total": 8,
+      "weeks_with_bust": 7,
       "worst": -0.2,
-      "zero": 6
+      "zero": 7
     },
     {
       "fantasy_team": "Burrow my Dak in her ass",
@@ -509,10 +548,10 @@
       "manager": "Jcarp12",
       "negative": 1,
       "roster_id": "5",
-      "total": 5,
-      "weeks_with_bust": 5,
+      "total": 6,
+      "weeks_with_bust": 6,
       "worst": -0.7,
-      "zero": 4
+      "zero": 5
     },
     {
       "fantasy_team": "NFL IR Squad",
@@ -585,6 +624,16 @@
       "zero": 1
     },
     {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "negative": 0,
+      "roster_id": "9",
+      "total": 1,
+      "weeks_with_bust": 1,
+      "worst": 0.0,
+      "zero": 1
+    },
+    {
       "fantasy_team": "Taylor Park Boys",
       "manager": "tsare",
       "negative": 0,
@@ -593,20 +642,10 @@
       "weeks_with_bust": 1,
       "worst": 0.0,
       "zero": 1
-    },
-    {
-      "fantasy_team": "Pukake Party",
-      "manager": "showstoppa96",
-      "negative": 0,
-      "roster_id": "9",
-      "total": 0,
-      "weeks_with_bust": 0,
-      "worst": null,
-      "zero": 0
     }
   ],
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-15T23:34:54+00:00"
+  "updated_at": "2026-12-20T22:59:16+00:00"
 }

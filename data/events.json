@@ -480,6 +480,45 @@
       "roster_id": "8",
       "type": "Zero",
       "week": 14
+    },
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "ATL @ WSH",
+      "nfl_team": "ATL",
+      "player": "Drake London",
+      "player_id": "8112",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 15
+    },
+    {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "nfl_game": "NO @ TB",
+      "nfl_team": "NO",
+      "player": "Devaughn Vele",
+      "player_id": "11834",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "5",
+      "type": "Zero",
+      "week": 15
+    },
+    {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "nfl_game": "JAX @ HOU",
+      "nfl_team": "JAC",
+      "player": "Jakobi Meyers",
+      "player_id": "5947",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "9",
+      "type": "Zero",
+      "week": 15
     }
   ],
   "identity": "1391788553402347520:2026"
