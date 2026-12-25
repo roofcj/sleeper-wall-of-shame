@@ -520,6 +520,19 @@
       "roster_id": "9",
       "type": "Zero",
       "week": 15
+    },
+    {
+      "fantasy_team": "NFL IR Squad",
+      "manager": "Jeb5",
+      "nfl_game": "HOU @ PHI",
+      "nfl_team": "HOU",
+      "player": "Dalton Schultz",
+      "player_id": "5001",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "10",
+      "type": "Zero",
+      "week": 16
     }
   ],
   "leaderboard": [
@@ -558,10 +571,10 @@
       "manager": "Jeb5",
       "negative": 0,
       "roster_id": "10",
-      "total": 5,
-      "weeks_with_bust": 3,
+      "total": 6,
+      "weeks_with_bust": 4,
       "worst": 0.0,
-      "zero": 5
+      "zero": 6
     },
     {
       "fantasy_team": "St Browns Apostles",
@@ -647,5 +660,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-22T07:14:04+00:00"
+  "updated_at": "2026-12-25T06:48:29+00:00"
 }

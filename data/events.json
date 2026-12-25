@@ -519,6 +519,19 @@
       "roster_id": "9",
       "type": "Zero",
       "week": 15
+    },
+    {
+      "fantasy_team": "NFL IR Squad",
+      "manager": "Jeb5",
+      "nfl_game": "HOU @ PHI",
+      "nfl_team": "HOU",
+      "player": "Dalton Schultz",
+      "player_id": "5001",
+      "points": 0.0,
+      "position": "TE",
+      "roster_id": "10",
+      "type": "Zero",
+      "week": 16
     }
   ],
   "identity": "1391788553402347520:2026"
