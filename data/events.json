@@ -521,6 +521,19 @@
       "week": 15
     },
     {
+      "fantasy_team": "McCalf Hurts",
+      "manager": "imvmitch",
+      "nfl_game": "CAR @ PIT",
+      "nfl_team": "CAR",
+      "player": "Tommy Tremble",
+      "player_id": "7694",
+      "points": -0.1,
+      "position": "TE",
+      "roster_id": "12",
+      "type": "Negative",
+      "week": 16
+    },
+    {
       "fantasy_team": "NFL IR Squad",
       "manager": "Jeb5",
       "nfl_game": "HOU @ PHI",
@@ -530,6 +543,32 @@
       "points": 0.0,
       "position": "TE",
       "roster_id": "10",
+      "type": "Zero",
+      "week": 16
+    },
+    {
+      "fantasy_team": "John Cena’s Make-A-Wish",
+      "manager": "AuntHelga",
+      "nfl_game": "TB @ ATL",
+      "nfl_team": "ATL",
+      "player": "Drake London",
+      "player_id": "8112",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "11",
+      "type": "Zero",
+      "week": 16
+    },
+    {
+      "fantasy_team": "Jcarp12",
+      "manager": "Jcarp12",
+      "nfl_game": "NE @ NYJ",
+      "nfl_team": "NE",
+      "player": "Mack Hollins",
+      "player_id": "4177",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "5",
       "type": "Zero",
       "week": 16
     }
