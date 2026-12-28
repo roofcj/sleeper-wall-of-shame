@@ -537,6 +537,19 @@
     {
       "fantasy_team": "NFL IR Squad",
       "manager": "Jeb5",
+      "nfl_game": "TEN @ LV",
+      "nfl_team": "TEN",
+      "player": "Carnell Tate",
+      "player_id": "13279",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "10",
+      "type": "Zero",
+      "week": 16
+    },
+    {
+      "fantasy_team": "NFL IR Squad",
+      "manager": "Jeb5",
       "nfl_game": "HOU @ PHI",
       "nfl_team": "HOU",
       "player": "Dalton Schultz",
@@ -596,6 +609,16 @@
       "zero": 6
     },
     {
+      "fantasy_team": "NFL IR Squad",
+      "manager": "Jeb5",
+      "negative": 0,
+      "roster_id": "10",
+      "total": 7,
+      "weeks_with_bust": 4,
+      "worst": 0.0,
+      "zero": 7
+    },
+    {
       "fantasy_team": "Burrow my Dak in her ass",
       "manager": "Corboner",
       "negative": 1,
@@ -604,16 +627,6 @@
       "weeks_with_bust": 6,
       "worst": -1.0,
       "zero": 5
-    },
-    {
-      "fantasy_team": "NFL IR Squad",
-      "manager": "Jeb5",
-      "negative": 0,
-      "roster_id": "10",
-      "total": 6,
-      "weeks_with_bust": 4,
-      "worst": 0.0,
-      "zero": 6
     },
     {
       "fantasy_team": "St Browns Apostles",
@@ -699,5 +712,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-27T22:44:13+00:00"
+  "updated_at": "2026-12-28T02:35:32+00:00"
 }

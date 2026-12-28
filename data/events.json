@@ -536,6 +536,19 @@
     {
       "fantasy_team": "NFL IR Squad",
       "manager": "Jeb5",
+      "nfl_game": "TEN @ LV",
+      "nfl_team": "TEN",
+      "player": "Carnell Tate",
+      "player_id": "13279",
+      "points": 0.0,
+      "position": "WR",
+      "roster_id": "10",
+      "type": "Zero",
+      "week": 16
+    },
+    {
+      "fantasy_team": "NFL IR Squad",
+      "manager": "Jeb5",
       "nfl_game": "HOU @ PHI",
       "nfl_team": "HOU",
       "player": "Dalton Schultz",
