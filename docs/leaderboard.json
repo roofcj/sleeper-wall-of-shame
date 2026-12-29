@@ -1,5 +1,5 @@
 {
-  "current_week": 16,
+  "current_week": 17,
   "events": [
     {
       "fantasy_team": "Burrow my Dak in her ass",
@@ -585,6 +585,19 @@
       "roster_id": "5",
       "type": "Zero",
       "week": 16
+    },
+    {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "nfl_game": "NYG @ DET",
+      "nfl_team": "DET",
+      "player": "Isiah Pacheco",
+      "player_id": "8205",
+      "points": 0.0,
+      "position": "RB",
+      "roster_id": "9",
+      "type": "Zero",
+      "week": 16
     }
   ],
   "leaderboard": [
@@ -679,20 +692,20 @@
       "zero": 2
     },
     {
-      "fantasy_team": "Penix Tuten",
-      "manager": "ariem",
-      "negative": 0,
-      "roster_id": "3",
-      "total": 1,
-      "weeks_with_bust": 1,
-      "worst": 0.0,
-      "zero": 1
-    },
-    {
       "fantasy_team": "Pukake Party",
       "manager": "showstoppa96",
       "negative": 0,
       "roster_id": "9",
+      "total": 2,
+      "weeks_with_bust": 2,
+      "worst": 0.0,
+      "zero": 2
+    },
+    {
+      "fantasy_team": "Penix Tuten",
+      "manager": "ariem",
+      "negative": 0,
+      "roster_id": "3",
       "total": 1,
       "weeks_with_bust": 1,
       "worst": 0.0,
@@ -712,5 +725,5 @@
   "league": "Hoodrich 2: Electric Boogaloo",
   "league_id": "1391788553402347520",
   "season": "2026",
-  "updated_at": "2026-12-28T02:35:32+00:00"
+  "updated_at": "2026-12-29T11:54:39+00:00"
 }

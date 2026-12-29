@@ -584,6 +584,19 @@
       "roster_id": "5",
       "type": "Zero",
       "week": 16
+    },
+    {
+      "fantasy_team": "Pukake Party",
+      "manager": "showstoppa96",
+      "nfl_game": "NYG @ DET",
+      "nfl_team": "DET",
+      "player": "Isiah Pacheco",
+      "player_id": "8205",
+      "points": 0.0,
+      "position": "RB",
+      "roster_id": "9",
+      "type": "Zero",
+      "week": 16
     }
   ],
   "identity": "1391788553402347520:2026"
