@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-30",
+  "fetched_on": "2026-12-31",
   "players": {
     "10213": {
       "full_name": "Tre Tucker",
@@ -195,6 +195,11 @@
       "full_name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC"
+    },
+    "11655": {
+      "full_name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team": "NYG"
     },
     "1166": {
       "full_name": "Kirk Cousins",
